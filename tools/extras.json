@@ -12,8 +12,42 @@
     }
   ],
   "vacantVillages": [
-    {"county": "新北市", "district": "永和區永成里"}
+    {
+      "county": "新北市",
+      "district": "永和區永成里"
+    }
   ],
   "_vacantVillagesNote": "中壢區普強里原列於此，但 11/17 選舉公報刊登六位候選人，已移到 added.json",
-  "_vacantVillagesSource": "內政部國土測繪中心村里界圖（1150817 版，7,780 村里）與中選會村里長候選人登記名冊比對，名冊中沒有登記者的村里"
+  "_vacantVillagesSource": "內政部國土測繪中心村里界圖（1150817 版，7,780 村里）與中選會村里長候選人登記名冊比對，名冊中沒有登記者的村里",
+  "stoppedRaces": [
+    {
+      "office": "village",
+      "county": "彰化縣",
+      "district": "田尾鄉新興村",
+      "reason": "候選人蒲創結死亡，候選人數不足應選名額",
+      "source": "https://www.mirrormedia.mg/external/setn_1943791"
+    },
+    {
+      "office": "village",
+      "county": "嘉義縣",
+      "district": "太保市安仁里",
+      "reason": "候選人陳政龍死亡，候選人數不足應選名額",
+      "source": "https://www.mirrormedia.mg/external/setn_1943791"
+    },
+    {
+      "office": "village",
+      "county": "新北市",
+      "district": "三重區長安里",
+      "reason": "候選人李定軒死亡，候選人數不足應選名額",
+      "source": "https://www.mirrormedia.mg/external/setn_1943791"
+    },
+    {
+      "office": "township_rep",
+      "county": "臺東縣",
+      "district": "金峰鄉第2選舉區",
+      "reason": "候選人許政輝死亡，候選人數不足應選名額",
+      "source": "https://www.mirrormedia.mg/external/setn_1943791"
+    }
+  ],
+  "_stoppedRacesNote": "候選人死亡致人數不足、依選罷法停止選舉的選區（11/28 不投這一類票，擇期重行選舉）。來源：中天 11/24、鏡週刊（三立）11/23 報導；中選會公告重選日期後補上"
 }

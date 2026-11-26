@@ -58,6 +58,14 @@ for (const [i, v] of (data.vacantVillages ?? []).entries()) {
   if (villageKeys.has(v.county + v.district)) err(where, '這個村里已有村里長參選人，不能列為無人登記');
 }
 
+const allRaceKeys = new Set((data.races ?? []).map((r) => [r.office, r.county, r.district ?? ''].join('~')));
+for (const [i, s] of (data.stoppedRaces ?? []).entries()) {
+  const where = `stoppedRaces[${i}] ${s.county ?? '?'} ${s.district ?? ''}`;
+  if (!allRaceKeys.has([s.office, s.county, s.district ?? ''].join('~'))) err(where, '找不到這個選區');
+  if (!s.reason?.trim()) err(where, '缺少 reason');
+  if (!/^https:\/\//.test(s.source ?? '')) err(where, 'source 必須是 https 網址');
+}
+
 const raceKeys = new Set();
 let people = 0;
 for (const [i, r] of (data.races ?? []).entries()) {

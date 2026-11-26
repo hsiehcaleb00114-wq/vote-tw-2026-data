@@ -15,7 +15,7 @@ const extras = JSON.parse(readFileSync(join(ROOT, 'tools', 'extras.json'), 'utf8
 // 開票結果（result）由開票工具寫入，重新套用時保留
 const oldResults = new Map((data.referendums ?? []).map((r) => [r.no, r.result]));
 const { races, ...head } = data;
-const merged = { ...head, referendums: extras.referendums.map((r) => ({ ...r, ...(oldResults.get(r.no) ? { result: oldResults.get(r.no) } : {}) })), vacantVillages: extras.vacantVillages, races };
+const merged = { ...head, referendums: extras.referendums.map((r) => ({ ...r, ...(oldResults.get(r.no) ? { result: oldResults.get(r.no) } : {}) })), vacantVillages: extras.vacantVillages, stoppedRaces: extras.stoppedRaces ?? [], races };
 merged.updated = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
 writeElection(DATA, merged);
-console.log(`公投 ${merged.referendums.length} 案、無人登記村里 ${merged.vacantVillages.length} 個，updated = ${merged.updated}`);
+console.log(`公投 ${merged.referendums.length} 案、無人登記村里 ${merged.vacantVillages.length} 個、停止選舉 ${merged.stoppedRaces.length} 區，updated = ${merged.updated}`);

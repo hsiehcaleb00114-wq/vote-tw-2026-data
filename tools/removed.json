@@ -239,6 +239,49 @@
       "reason": "未列入號次抽籤結果與選舉公報",
       "source": "https://web.cec.gov.tw/api/file/8085ca4b-d6cb-43e4-94b2-ae1b32753a21.pdf",
       "note": "選舉公報檔名所載候選人數也少一人"
+    },
+    {
+      "office": "township_rep",
+      "county": "花蓮縣",
+      "district": "新城鄉第1選舉區",
+      "name": "邱鳳英",
+      "reason": "9/22 昏倒送醫不治，未列入候選人公告",
+      "source": "https://www.mirrormedia.mg/external/setn_1943791",
+      "note": "10/27 抽籤前已過世；公報為掃描圖片未能讀出，依自由時報、聯合報 9/23 報導"
+    },
+    {
+      "office": "village",
+      "county": "彰化縣",
+      "district": "田尾鄉新興村",
+      "name": "蒲創結",
+      "reason": "死亡，選區停止選舉",
+      "source": "https://www.mirrormedia.mg/external/setn_1943791",
+      "note": "見 extras.json stoppedRaces"
+    },
+    {
+      "office": "village",
+      "county": "嘉義縣",
+      "district": "太保市安仁里",
+      "name": "陳政龍",
+      "reason": "死亡，選區停止選舉",
+      "source": "https://ctinews.com/news/items/q6xVkVp7n7",
+      "note": "報導寫法有「陳政龍」「陳正隆」兩種，名冊為陳政龍"
+    },
+    {
+      "office": "village",
+      "county": "新北市",
+      "district": "三重區長安里",
+      "name": "李定軒",
+      "reason": "11/13 車禍死亡，選區停止選舉",
+      "source": "https://ctinews.com/news/items/q6xVkVp7n7"
+    },
+    {
+      "office": "township_rep",
+      "county": "臺東縣",
+      "district": "金峰鄉第2選舉區",
+      "name": "許政輝",
+      "reason": "死亡，選區停止選舉",
+      "source": "https://ctinews.com/news/items/q6xVkVp7n7"
     }
   ]
 }
