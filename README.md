@@ -67,6 +67,30 @@ App 用「`updated`＋`results.updatedAt`」判斷資料新舊，開票夜每次
 
 中選會即時開票的資料格式要等 2026 開票網站上線才能確認，屆時再寫轉換程式產生上面的 CSV。
 
+### 開票夜自動更新（tools/live/run.mjs）
+
+每隔一段時間抓票數 → `apply_results.mjs`（＋公投 `apply_referendum.mjs`）→ `check.mjs` → commit、push：
+
+```
+node tools/live/run.mjs --source cec --interval 120          # 正式（source-cec.mjs 待 11/28 依開票網站格式補上）
+node tools/live/run.mjs --source csv:票數.csv --once          # 手動整理的 CSV
+node tools/live/run.mjs --source cec --final --once           # 全部開完：寫入最終結果
+```
+
+- 對不到參選人、`check.mjs` 不通過、開票進度比上一輪少（抓到舊資料）時，自動還原 `election.json`，這輪不推
+- 票數沒有變化時不推；push 失敗會先 `pull --rebase` 再試；任何錯誤都只記錄，下一輪照常執行（Ctrl+C 結束）
+- 停止選舉的選區不會有票數
+- 演練：在 repo 的複本、遠端指向本機的測試 repo，執行 `REHEARSAL=1 node tools/live/run.mjs --source sim --interval 3`（每輪進度 +20%，五輪開完；遠端是 GitHub 時會拒絕執行）
+
+### 候選人與號次：中選會選舉專區
+
+中選會選舉專區（https://info.cec.gov.tw/vote2026/ ）的 `static/json/cand/00000.json` 有全部正式候選人與號次。
+
+- `node tools/cec_candidates.mjs` 列出與 election.json 的差異（選區、姓名、號次）
+- `node tools/apply_cec.mjs` 依名單補號次、修正缺字姓名；名單不同的選區整個改依中選會（政黨從各縣市候選人檔查）
+- 名單是抽籤時的版本：之後死亡或不予公告的人記在 `tools/removed.json`，不會被加回來
+- 11/27 比對：原有 17,833 個號次全部一致；補上 849 個號次、修正 13 個缺字姓名；198 個選區有登記後資格不符、未列入名單與公報的人，已移除。中選會名單沒有新竹市的里長與臺中市和平區長，這幾區維持選舉公報的資料
+
 ### 測試用模擬資料
 
 `node tools/simulate_results.mjs 0.35`（開票 35%，加 `--final` 為最終結果）會產生**假的**票數到 `tools/sim/`（不納入版本控制），只用來測試 App 畫面。`check.mjs` 會擋下來源標示為模擬的資料，避免誤推。
