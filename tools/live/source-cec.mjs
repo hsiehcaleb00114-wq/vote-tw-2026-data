@@ -79,7 +79,9 @@ export function pageOf(race, codes) {
       return `${p}/${c}000000000000.html`;
     case 'council': {
       const y = d.match(/第(\d+)選舉區/)?.[1];
-      return y ? `${p}/${c}${pad(y, 2)}0000000000.html` : null;
+      // 原住民議員：平地 T2、山地 T3
+      const q = STAGE === 'prior' ? p : race.indigenous === 'plain' ? 'T2' : race.indigenous === 'mountain' ? 'T3' : p;
+      return y ? `${q}/${c}${pad(y, 2)}0000000000.html` : null;
     }
     case 'township': {
       const [, t] = townOf();
@@ -105,14 +107,20 @@ const text = (html) => html.replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').rep
 /** 解析一頁：開票進度與每位候選人的票數 */
 export function parsePage(html) {
   const plain = text(html);
-  const prog = plain.match(/已送\s*\/\s*應送\s*[:：]\s*([\d,]+)\s*\/\s*([\d,]+)/);
+  // 2026：「已送投票所數/總投票所數: 0/1790」；2022：「投開票所數 已送/應送: 351/351」
+  const prog =
+    plain.match(/已送投票所數\s*\/\s*總投票所數\s*[:：]\s*([\d,]+)\s*\/\s*([\d,]+)/) ??
+    plain.match(/已送\s*\/\s*應送\s*[:：]\s*([\d,]+)\s*\/\s*([\d,]+)/);
   const num = (s) => Number(String(s).replace(/,/g, ''));
   const rows = [];
   for (const tr of html.match(/<tr[\s\S]*?<\/tr>/g) ?? []) {
     const cells = [...tr.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map((m) => text(m[1]).trim());
-    // 得票數頁：註記、號次、姓名、性別、得票數、得票率、政黨；簡歷頁：號次、姓名、性別、政黨…
-    if (cells.length >= 7 && /^\d+$/.test(cells[1]) && /^[\d,]+$/.test(cells[4])) {
-      rows.push({ mark: cells[0], no: Number(cells[1]), name: cells[2], votes: num(cells[4]) });
+    // 得票數頁：[註記]、號次、姓名、性別、得票數、得票率、政黨（2026 開票中沒有註記欄）；簡歷頁：號次、姓名、性別、政黨
+    const at = /^\d+$/.test(cells[0] ?? '') ? 0 : /^\d+$/.test(cells[1] ?? '') ? 1 : -1;
+    if (at >= 0 && cells.length >= at + 5 && /^[\d,]+$/.test(cells[at + 3])) {
+      // 當選標記可能在註記欄、姓名欄或圖片說明
+      const mark = (at === 1 ? cells[0] : '') + (/[◎●]/.test(tr) ? '◎' : '') + (/alt="[^"]*當選/.test(tr) ? '◎' : '');
+      rows.push({ mark, no: Number(cells[at]), name: cells[at + 1].replace(/[◎●]/g, '').trim(), votes: num(cells[at + 3]) });
     } else if (cells.length >= 3 && /^\d+$/.test(cells[0]) && STAGE === 'prior') {
       rows.push({ mark: '', no: Number(cells[0]), name: cells[1], votes: 0 });
     }
