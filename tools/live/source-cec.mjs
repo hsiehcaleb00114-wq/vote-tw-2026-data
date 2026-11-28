@@ -9,7 +9,7 @@
 //
 // 環境變數：
 //   CEC_STAGE=prior   用候選人簡歷頁測試對應（沒有票數），預設 count
-//   CEC_SLICE=700       每輪輪流抓幾頁鄉鎮、代表、村里長
+//   CEC_SLICE=1400      每輪輪流抓幾頁鄉鎮、代表、村里長
 //   CEC_CONCURRENCY=6
 
 import { normName } from '../cec_candidates.mjs';
@@ -18,7 +18,7 @@ const BASE = 'https://vote.cec.gov.tw/2026-local/zh-TW';
 const TREE = 'https://vote.cec.gov.tw/2026-local/assets/def/tree-compiled.2026-local.min.json';
 const STAGE = process.env.CEC_STAGE ?? 'count';
 const CONCURRENCY = Number(process.env.CEC_CONCURRENCY ?? 6);
-const SLICE = Number(process.env.CEC_SLICE ?? 700);
+const SLICE = Number(process.env.CEC_SLICE ?? 1400);
 const PREFIX = STAGE === 'prior'
   ? { mayor: 'CC', council: 'CT', township: 'CD', township_rep: 'CR', village: 'CV' }
   : { mayor: 'TC', council: 'T1', township: 'TD', township_rep: 'T4', village: 'TV' };
@@ -155,8 +155,8 @@ let codes;
 let cursor = 0; // 鄉鎮、代表、村里長輪流抓的位置
 
 /**
- * 每輪：縣市長、議員全部抓（243 頁）；鄉鎮市長、代表、村里長（約 8,700 頁）每輪輪流抓一段（CEC_SLICE，預設 700），
- * 約 12 輪抓完一遍。沒抓到的選區沿用 election.json 裡上一次的票數。
+ * 每輪：縣市長、議員全部抓（243 頁）；鄉鎮市長、代表、村里長（約 8,700 頁）每輪輪流抓一段（CEC_SLICE，預設 1400），
+ * 約 6 輪（30 分鐘）抓完一遍。沒抓到的選區沿用 election.json 裡上一次的票數。
  */
 export async function fetchRound(data) {
   codes ??= await loadCodes();

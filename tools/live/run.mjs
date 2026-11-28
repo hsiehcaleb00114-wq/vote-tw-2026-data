@@ -5,7 +5,7 @@
 //   node tools/live/run.mjs --source sim --dry-run   演練：模擬資料，不 commit、不 push
 //
 // 選項：
-//   --interval 秒數   每輪間隔（預設 120）
+//   --interval 秒數   每輪間隔（預設 300）
 //   --once            只跑一輪
 //   --dry-run         不 commit、不 push（election.json 會被改，結束後用 git checkout election.json 還原）
 //   --final           寫入最終結果（results.final = true）
@@ -32,7 +32,7 @@ const opt = (name, fallback) => {
   return i === -1 ? fallback : args[i + 1];
 };
 const sourceName = opt('source');
-const interval = Number(opt('interval', 120)) * 1000;
+const interval = Number(opt('interval', 300)) * 1000;
 const once = args.includes('--once');
 const dryRun = args.includes('--dry-run');
 const final = args.includes('--final');
