@@ -72,7 +72,7 @@ App 用「`updated`＋`results.updatedAt`」判斷資料新舊，開票夜每次
 每隔一段時間抓票數 → `apply_results.mjs`（＋公投 `apply_referendum.mjs`）→ `check.mjs` → commit、push：
 
 ```
-node tools/live/run.mjs --source cec --interval 120          # 正式（source-cec.mjs 待 11/28 依開票網站格式補上）
+node tools/live/run.mjs --source cec --interval 120          # 正式：中選會計票網站 vote.cec.gov.tw（source-cec.mjs）
 node tools/live/run.mjs --source csv:票數.csv --once          # 手動整理的 CSV
 node tools/live/run.mjs --source cec --final --once           # 全部開完：寫入最終結果
 ```

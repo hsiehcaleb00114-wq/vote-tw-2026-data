@@ -74,6 +74,17 @@ async function round(source) {
   const before = readFileSync(DATA, 'utf8');
   const data = JSON.parse(before);
   const got = await source.fetchRound(data);
+  if (got.report) {
+    const r = got.report;
+    log(`抓到 ${got.rows?.length ?? 0} 人的票數；頁面不存在 ${r.notFound?.length ?? 0}、錯誤 ${r.errors?.length ?? 0}、姓名對不到 ${r.nameMiss?.length ?? 0}`);
+    for (const line of [...(r.errors ?? []), ...(r.nameMiss ?? [])].slice(0, 5)) log('  ' + line);
+  }
+  // 還沒開始開票（頁面都還沒有票數）時不寫入，避免 App 顯示全部 0 票
+  const hasVotes = (got.rows ?? []).some((r) => r.votes > 0) || (got.referendums ?? []).some((q) => q.agree + q.disagree > 0);
+  if (!got.csvFile && !hasVotes) {
+    log('… 還沒有票數，等下一輪');
+    return;
+  }
   const csvFile = got.csvFile ?? writeCsv(got.rows ?? []);
   const reported = got.progress?.reported ?? -1;
   if (reported < lastReported) {
