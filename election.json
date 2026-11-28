@@ -2,10 +2,10 @@
   "version": 1,
   "updated": "2026-11-28",
   "source": "中選會「115年地方公職人員選舉候選人登記名冊」，議員以上已排除 10/16 審定不合格者；號次：中央社 10/27 整理各縣市選委會抽籤結果；號次：中選會選舉公報（115/11/17）；號次：中選會選舉公報（115/11/17 公告）；號次：中選會選舉公報（115/11/17 公告，掃描版以 OCR 判讀）；號次：各縣市選委會候選人姓名號次抽籤結果（115/10/27）；號次依中選會選舉專區候選人名單",
-  "referendums": [{"no": 22, "question": "你是否支持政府使用「核電」振興經濟，以廢除「非核家園」的能源政策？", "proposer": "立法院", "date": "2026-11-28", "forums": "2026-11-09/2026-11-21", "sourceUrl": "https://web.cec.gov.tw/api/file/3ea9497f-7945-49a2-bd4b-375e3d6f1ddf.pdf", "infoUrl": "https://web.cec.gov.tw/referendum", "result": {"agree": 7427955, "disagree": 4554010, "electorate": 20003835, "invalid": 566993, "reported": 18234, "total": 18248}}],
+  "referendums": [{"no": 22, "question": "你是否支持政府使用「核電」振興經濟，以廢除「非核家園」的能源政策？", "proposer": "立法院", "date": "2026-11-28", "forums": "2026-11-09/2026-11-21", "sourceUrl": "https://web.cec.gov.tw/api/file/3ea9497f-7945-49a2-bd4b-375e3d6f1ddf.pdf", "infoUrl": "https://web.cec.gov.tw/referendum", "result": {"agree": 7428843, "disagree": 4554396, "electorate": 20003835, "invalid": 567039, "reported": 18236, "total": 18248}}],
   "vacantVillages": [{"county": "新北市", "district": "永和區永成里"}],
   "stoppedRaces": [{"office": "village", "county": "彰化縣", "district": "田尾鄉新興村", "reason": "候選人蒲創結死亡，候選人數不足應選名額", "source": "https://www.mirrormedia.mg/external/setn_1943791"}, {"office": "village", "county": "嘉義縣", "district": "太保市安仁里", "reason": "候選人陳政龍死亡，候選人數不足應選名額", "source": "https://www.mirrormedia.mg/external/setn_1943791"}, {"office": "village", "county": "新北市", "district": "三重區長安里", "reason": "候選人李定軒死亡，候選人數不足應選名額", "source": "https://www.mirrormedia.mg/external/setn_1943791"}, {"office": "township_rep", "county": "臺東縣", "district": "金峰鄉第2選舉區", "reason": "候選人許政輝死亡，候選人數不足應選名額", "source": "https://www.mirrormedia.mg/external/setn_1943791"}],
-  "results": {"updatedAt": "2026-11-28T22:51:51+08:00", "final": false, "source": "中選會計票資訊網站", "progress": {"reported": 18231, "total": 18248}},
+  "results": {"updatedAt": "2026-11-28T22:56:58+08:00", "final": false, "source": "中選會計票資訊網站", "progress": {"reported": 18235, "total": 18248}},
   "races": [
     {"office": "mayor", "county": "臺北市", "progress": {"reported": 1790, "total": 1790}, "candidates": [
       {"name": "郭璽", "party": "台灣麻將最大黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/01%E8%87%BA%E5%8C%97%E5%B8%82/01%E5%B8%82%E9%95%B7/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AC%AC9%E5%B1%86%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf#page=1", "votes": 2547},
@@ -52,20 +52,20 @@
       {"name": "何志勇", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/19%E6%96%B0%E7%AB%B9%E5%B8%82/01%E5%B8%82%E9%95%B7/%E6%96%B0%E7%AB%B9%E5%B8%82%E5%B8%82%E9%95%B7.pdf#page=1", "votes": 6422},
       {"name": "莊競程", "party": "民主進步黨", "number": 3, "sourceUrl": "https://eebulletin.cec.gov.tw/115/19%E6%96%B0%E7%AB%B9%E5%B8%82/01%E5%B8%82%E9%95%B7/%E6%96%B0%E7%AB%B9%E5%B8%82%E5%B8%82%E9%95%B7.pdf#page=1", "votes": 89261}
     ]},
-    {"office": "mayor", "county": "新竹縣", "progress": {"reported": 480, "total": 492}, "candidates": [
-      {"name": "鄭朝方", "party": "民主進步黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1", "votes": 168213},
-      {"name": "徐欣瑩", "party": "中國國民黨", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1", "votes": 120136},
-      {"name": "朱定瑀", "party": "無黨籍", "number": 3, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1", "votes": 6689}
+    {"office": "mayor", "county": "新竹縣", "progress": {"reported": 482, "total": 492}, "candidates": [
+      {"name": "鄭朝方", "party": "民主進步黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1", "votes": 168989},
+      {"name": "徐欣瑩", "party": "中國國民黨", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1", "votes": 120636},
+      {"name": "朱定瑀", "party": "無黨籍", "number": 3, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1", "votes": 6708}
     ]},
     {"office": "mayor", "county": "苗栗縣", "progress": {"reported": 508, "total": 508}, "candidates": [
       {"name": "陳品安", "party": "民主進步黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/08%E8%8B%97%E6%A0%97%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E8%8B%97%E6%A0%97%E7%B8%A3%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89.pdf#page=1", "votes": 107461},
       {"name": "鍾東錦", "party": "中國國民黨", "incumbent": true, "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/08%E8%8B%97%E6%A0%97%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E8%8B%97%E6%A0%97%E7%B8%A3%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89.pdf#page=1", "votes": 176917}
     ]},
-    {"office": "mayor", "county": "彰化縣", "progress": {"reported": 1083, "total": 1087}, "candidates": [
-      {"name": "陳素月", "party": "民主進步黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1", "votes": 300015},
-      {"name": "魏平政", "party": "中國國民黨", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1", "votes": 264469},
-      {"name": "邱建富", "party": "無黨籍", "number": 3, "sourceUrl": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1", "votes": 75085},
-      {"name": "陳重嘉", "party": "無黨籍", "number": 4, "sourceUrl": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1", "votes": 8760}
+    {"office": "mayor", "county": "彰化縣", "progress": {"reported": 1085, "total": 1087}, "candidates": [
+      {"name": "陳素月", "party": "民主進步黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1", "votes": 300442},
+      {"name": "魏平政", "party": "中國國民黨", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1", "votes": 265020},
+      {"name": "邱建富", "party": "無黨籍", "number": 3, "sourceUrl": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1", "votes": 75364},
+      {"name": "陳重嘉", "party": "無黨籍", "number": 4, "sourceUrl": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1", "votes": 8777}
     ]},
     {"office": "mayor", "county": "南投縣", "progress": {"reported": 496, "total": 496}, "candidates": [
       {"name": "許淑華", "party": "中國國民黨", "incumbent": true, "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/10%E5%8D%97%E6%8A%95%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E8%87%BA%E7%81%A3%E7%9C%81%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC20%E5%B1%86%E7%B8%A3%E9%95%B7.pdf#page=1", "votes": 169905},
@@ -1052,19 +1052,19 @@
       {"name": "王辰翔", "party": "中國國民黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/10%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC11%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 4866},
       {"name": "范文鴻", "party": "民主進步黨", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/10%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC11%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 3321}
     ]},
-    {"office": "council", "county": "新竹縣", "district": "第12選舉區", "area": "平地原住民", "seats": 1, "indigenous": "plain", "progress": {"reported": 480, "total": 492}, "candidates": [
-      {"name": "法隆伊佑", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/11%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC12%E3%80%8113%E3%80%8114%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 283},
-      {"name": "林秉君kaying．kuying．kalang", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/11%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC12%E3%80%8113%E3%80%8114%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 978}
+    {"office": "council", "county": "新竹縣", "district": "第12選舉區", "area": "平地原住民", "seats": 1, "indigenous": "plain", "progress": {"reported": 482, "total": 492}, "candidates": [
+      {"name": "法隆伊佑", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/11%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC12%E3%80%8113%E3%80%8114%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 285},
+      {"name": "林秉君kaying．kuying．kalang", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/11%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC12%E3%80%8113%E3%80%8114%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 982}
     ]},
-    {"office": "council", "county": "新竹縣", "district": "第13選舉區", "area": "尖石鄉及竹北市、湖口鄉、新豐鄉、關西鎮、新埔鎮、橫山鄉之山地原住民", "seats": 1, "indigenous": "mountain", "progress": {"reported": 338, "total": 349}, "candidates": [
-      {"name": "曾國大 Masaw．Moto", "party": "中國國民黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/11%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC12%E3%80%8113%E3%80%8114%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 1840},
+    {"office": "council", "county": "新竹縣", "district": "第13選舉區", "area": "尖石鄉及竹北市、湖口鄉、新豐鄉、關西鎮、新埔鎮、橫山鄉之山地原住民", "seats": 1, "indigenous": "mountain", "progress": {"reported": 339, "total": 349}, "candidates": [
+      {"name": "曾國大 Masaw．Moto", "party": "中國國民黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/11%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC12%E3%80%8113%E3%80%8114%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 1842},
       {"name": "范經生", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/11%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC12%E3%80%8113%E3%80%8114%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 760},
       {"name": "林世偉", "party": "無黨籍", "number": 3, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/11%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC12%E3%80%8113%E3%80%8114%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 366},
-      {"name": "羅恩加", "party": "無黨籍", "number": 4, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/11%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC12%E3%80%8113%E3%80%8114%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 1000},
+      {"name": "羅恩加", "party": "無黨籍", "number": 4, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/11%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC12%E3%80%8113%E3%80%8114%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 1001},
       {"name": "高忠正", "party": "無黨籍", "number": 5, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/11%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC12%E3%80%8113%E3%80%8114%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 1630}
     ]},
-    {"office": "council", "county": "新竹縣", "district": "第14選舉區", "area": "五峰鄉及芎林鄉、竹東鎮、寶山鄉、北埔鄉、峨眉鄉之山地原住民", "seats": 1, "indigenous": "mountain", "progress": {"reported": 142, "total": 143}, "candidates": [
-      {"name": "張益生", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/11%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC12%E3%80%8113%E3%80%8114%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 2091},
+    {"office": "council", "county": "新竹縣", "district": "第14選舉區", "area": "五峰鄉及芎林鄉、竹東鎮、寶山鄉、北埔鄉、峨眉鄉之山地原住民", "seats": 1, "indigenous": "mountain", "progress": {"reported": 143, "total": 143}, "candidates": [
+      {"name": "張益生", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/11%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC12%E3%80%8113%E3%80%8114%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 2092},
       {"name": "張雁萍", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/11%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC12%E3%80%8113%E3%80%8114%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 937},
       {"name": "Laling Yumin", "party": "民主進步黨", "number": 3, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/11%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC12%E3%80%8113%E3%80%8114%E9%81%B8%E8%88%89%E5%8D%80.pdf", "votes": 732}
     ]},
@@ -1076,21 +1076,21 @@
       {"name": "鄭美琴", "party": "無黨籍", "number": 5, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 3951},
       {"name": "張珈源", "party": "民主進步黨", "number": 6, "votes": 8160}
     ]},
-    {"office": "council", "county": "新竹縣", "district": "第2選舉區", "area": "竹北市竹北里、竹仁里、福德里、北崙里、中崙里、文化里、興安里、斗崙里、北興里、十興里、鹿場里、東興里、中興里、東平里、東海里、隘口里", "seats": 9, "womenSeats": 2, "progress": {"reported": 87, "total": 96}, "candidates": [
-      {"name": "林禹佑", "party": "中國國民黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 7089},
-      {"name": "范揚琪", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 1402},
-      {"name": "戴佩如", "party": "中國國民黨", "number": 3, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 2905},
-      {"name": "杜文中", "party": "中國國民黨", "number": 4, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 2960},
-      {"name": "邱靖雅", "party": "中國國民黨", "number": 5, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 5999},
-      {"name": "歐陽霆", "party": "民主進步黨", "number": 6, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 7168},
-      {"name": "游雅婷", "party": "台灣民眾黨", "number": 7, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 5567},
-      {"name": "朱健銘", "party": "無黨籍", "number": 8, "votes": 5281},
-      {"name": "蔡志環", "party": "中國國民黨", "number": 9, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=3", "votes": 3663},
-      {"name": "邵啟月", "party": "民主進步黨", "number": 10, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=3", "votes": 5441},
-      {"name": "蔡蕥鍹", "party": "民主進步黨", "number": 11, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=3", "votes": 3976},
-      {"name": "范格菱", "party": "民主進步黨", "number": 12, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=3", "votes": 3392},
-      {"name": "張育慈", "party": "時代力量", "number": 13, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=3", "votes": 3549},
-      {"name": "林碩彥", "party": "台灣民眾黨", "number": 14, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=3", "votes": 4789}
+    {"office": "council", "county": "新竹縣", "district": "第2選舉區", "area": "竹北市竹北里、竹仁里、福德里、北崙里、中崙里、文化里、興安里、斗崙里、北興里、十興里、鹿場里、東興里、中興里、東平里、東海里、隘口里", "seats": 9, "womenSeats": 2, "progress": {"reported": 88, "total": 96}, "candidates": [
+      {"name": "林禹佑", "party": "中國國民黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 7165},
+      {"name": "范揚琪", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 1406},
+      {"name": "戴佩如", "party": "中國國民黨", "number": 3, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 2932},
+      {"name": "杜文中", "party": "中國國民黨", "number": 4, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 2984},
+      {"name": "邱靖雅", "party": "中國國民黨", "number": 5, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 6056},
+      {"name": "歐陽霆", "party": "民主進步黨", "number": 6, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 7254},
+      {"name": "游雅婷", "party": "台灣民眾黨", "number": 7, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 5614},
+      {"name": "朱健銘", "party": "無黨籍", "number": 8, "votes": 5349},
+      {"name": "蔡志環", "party": "中國國民黨", "number": 9, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=3", "votes": 3712},
+      {"name": "邵啟月", "party": "民主進步黨", "number": 10, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=3", "votes": 5502},
+      {"name": "蔡蕥鍹", "party": "民主進步黨", "number": 11, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=3", "votes": 4019},
+      {"name": "范格菱", "party": "民主進步黨", "number": 12, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=3", "votes": 3419},
+      {"name": "張育慈", "party": "時代力量", "number": 13, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=3", "votes": 3590},
+      {"name": "林碩彥", "party": "台灣民眾黨", "number": 14, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=3", "votes": 4838}
     ]},
     {"office": "council", "county": "新竹縣", "district": "第3選舉區", "area": "湖口鄉", "seats": 5, "womenSeats": 1, "progress": {"reported": 63, "total": 63}, "candidates": [
       {"name": "余筱菁", "party": "民主進步黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/02%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC3%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 6244},
@@ -1129,16 +1129,16 @@
     {"office": "council", "county": "新竹縣", "district": "第8選舉區", "area": "芎林鄉", "seats": 1, "progress": {"reported": 20, "total": 20}, "candidates": [
       {"name": "黃正彪", "party": "中國國民黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/07%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC8%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 9436}
     ]},
-    {"office": "council", "county": "新竹縣", "district": "第9選舉區", "area": "竹東鎮、五峰鄉", "seats": 5, "womenSeats": 1, "progress": {"reported": 87, "total": 88}, "candidates": [
-      {"name": "鍾心渝", "party": "台灣民眾黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 6569},
-      {"name": "林昭錡", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 4469},
-      {"name": "羅俊傑", "party": "中國國民黨", "number": 3, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 7343},
-      {"name": "彭余美玲", "party": "中國國民黨", "number": 4, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 4836},
-      {"name": "黃豪杰", "party": "中國國民黨", "number": 5, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 6215},
-      {"name": "上官秋燕", "party": "中國國民黨", "number": 6, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 2928},
-      {"name": "鄭朝鐘", "party": "無黨籍", "number": 7, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 5746},
-      {"name": "林裙靜", "party": "無黨籍", "number": 8, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 1498},
-      {"name": "楊昌德", "party": "民主進步黨", "number": 9, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 6278}
+    {"office": "council", "county": "新竹縣", "district": "第9選舉區", "area": "竹東鎮、五峰鄉", "seats": 5, "womenSeats": 1, "progress": {"reported": 88, "total": 88}, "candidates": [
+      {"name": "鍾心渝", "party": "台灣民眾黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 6628},
+      {"name": "林昭錡", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 4492},
+      {"name": "羅俊傑", "party": "中國國民黨", "number": 3, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 7450},
+      {"name": "彭余美玲", "party": "中國國民黨", "number": 4, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 4918},
+      {"name": "黃豪杰", "party": "中國國民黨", "number": 5, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 6301},
+      {"name": "上官秋燕", "party": "中國國民黨", "number": 6, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 2962},
+      {"name": "鄭朝鐘", "party": "無黨籍", "number": 7, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 5849},
+      {"name": "林裙靜", "party": "無黨籍", "number": 8, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 1516},
+      {"name": "楊昌德", "party": "民主進步黨", "number": 9, "sourceUrl": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/08%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%AC%AC9%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=2", "votes": 6377}
     ]},
     {"office": "council", "county": "苗栗縣", "district": "第1選舉區", "area": "苗栗市、公館鄉、頭屋鄉", "seats": 9, "womenSeats": 2, "progress": {"reported": 119, "total": 119}, "candidates": [
       {"name": "彭賢淳", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/08%E8%8B%97%E6%A0%97%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/%E8%8B%97%E6%A0%97%E7%B8%A3%E8%AD%B0%E5%93%A1%E7%AC%AC1%E9%81%B8%E5%8D%80.pdf#page=3", "votes": 3395},
@@ -1212,32 +1212,32 @@
       {"name": "黃茹君Haking Yumaʼ", "party": "無黨籍", "number": 1, "votes": 1972},
       {"name": "劉美蘭 Iwan．Sigiy", "party": "中國國民黨", "number": 2, "votes": 1909}
     ]},
-    {"office": "council", "county": "彰化縣", "district": "第10選舉區", "area": "山地原住民", "seats": 1, "indigenous": "mountain", "progress": {"reported": 1083, "total": 1087}, "candidates": [
-      {"name": "謝秀美", "party": "無黨籍", "number": 1, "votes": 135},
-      {"name": "張瑋婷", "party": "中國國民黨", "number": 2, "votes": 431},
-      {"name": "高采翎", "party": "台灣民眾黨", "number": 3, "votes": 76},
+    {"office": "council", "county": "彰化縣", "district": "第10選舉區", "area": "山地原住民", "seats": 1, "indigenous": "mountain", "progress": {"reported": 1085, "total": 1087}, "candidates": [
+      {"name": "謝秀美", "party": "無黨籍", "number": 1, "votes": 136},
+      {"name": "張瑋婷", "party": "中國國民黨", "number": 2, "votes": 436},
+      {"name": "高采翎", "party": "台灣民眾黨", "number": 3, "votes": 77},
       {"name": "肯當．迪洛安", "party": "無黨籍", "number": 4, "votes": 133},
       {"name": "王昌智 Mac Lunai", "party": "無黨籍", "number": 5, "votes": 12},
-      {"name": "高世鴻", "party": "無黨籍", "number": 6, "votes": 110},
+      {"name": "高世鴻", "party": "無黨籍", "number": 6, "votes": 120},
       {"name": "金凱傑 Ilia．Nangavulan", "party": "中國國民黨", "number": 7, "votes": 278},
       {"name": "吳秋祿", "party": "中國國民黨", "number": 8, "votes": 318}
     ]},
-    {"office": "council", "county": "彰化縣", "district": "第1選舉區", "area": "彰化市、花壇鄉、芬園鄉", "seats": 12, "womenSeats": 3, "progress": {"reported": 244, "total": 248}, "candidates": [
-      {"name": "許雅琳", "party": "民主進步黨", "number": 1, "votes": 12395},
-      {"name": "許原龍", "party": "中國國民黨", "number": 2, "votes": 12139},
-      {"name": "陳銌銌", "party": "無黨籍", "number": 3, "votes": 6016},
-      {"name": "温芝樺", "party": "中國國民黨", "number": 4, "votes": 10871},
-      {"name": "莊陞漢", "party": "民主進步黨", "number": 5, "votes": 6155},
-      {"name": "黃玉如", "party": "無黨籍", "number": 6, "votes": 6644},
-      {"name": "黃千宴", "party": "中國國民黨", "number": 7, "votes": 6953},
-      {"name": "顧勝敏", "party": "中國國民黨", "number": 8, "votes": 8792},
-      {"name": "白玉如", "party": "中國國民黨", "number": 9, "votes": 7332},
-      {"name": "李成濟", "party": "民主進步黨", "number": 10, "votes": 10055},
-      {"name": "林世賢", "party": "民主進步黨", "number": 11, "votes": 14132},
-      {"name": "林世明", "party": "民主進步黨", "number": 12, "votes": 13270},
-      {"name": "吳韋達", "party": "台灣民眾黨", "number": 13, "votes": 10312},
-      {"name": "楊子賢", "party": "民主進步黨", "number": 14, "votes": 13787},
-      {"name": "謝宗樺", "party": "無黨籍", "number": 15, "votes": 7500}
+    {"office": "council", "county": "彰化縣", "district": "第1選舉區", "area": "彰化市、花壇鄉、芬園鄉", "seats": 12, "womenSeats": 3, "progress": {"reported": 246, "total": 248}, "candidates": [
+      {"name": "許雅琳", "party": "民主進步黨", "number": 1, "votes": 12475},
+      {"name": "許原龍", "party": "中國國民黨", "number": 2, "votes": 12202},
+      {"name": "陳銌銌", "party": "無黨籍", "number": 3, "votes": 6031},
+      {"name": "温芝樺", "party": "中國國民黨", "number": 4, "votes": 11010},
+      {"name": "莊陞漢", "party": "民主進步黨", "number": 5, "votes": 6177},
+      {"name": "黃玉如", "party": "無黨籍", "number": 6, "votes": 6722},
+      {"name": "黃千宴", "party": "中國國民黨", "number": 7, "votes": 7004},
+      {"name": "顧勝敏", "party": "中國國民黨", "number": 8, "votes": 8831},
+      {"name": "白玉如", "party": "中國國民黨", "number": 9, "votes": 7365},
+      {"name": "李成濟", "party": "民主進步黨", "number": 10, "votes": 10091},
+      {"name": "林世賢", "party": "民主進步黨", "number": 11, "votes": 14316},
+      {"name": "林世明", "party": "民主進步黨", "number": 12, "votes": 13341},
+      {"name": "吳韋達", "party": "台灣民眾黨", "number": 13, "votes": 10396},
+      {"name": "楊子賢", "party": "民主進步黨", "number": 14, "votes": 13911},
+      {"name": "謝宗樺", "party": "無黨籍", "number": 15, "votes": 7735}
     ]},
     {"office": "council", "county": "彰化縣", "district": "第2選舉區", "area": "鹿港鎮、福興鄉、秀水鄉", "seats": 7, "womenSeats": 1, "progress": {"reported": 141, "total": 141}, "candidates": [
       {"name": "楊竣程", "party": "中國國民黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%AC%AC02%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 7334},
@@ -1314,9 +1314,9 @@
       {"name": "洪子超", "party": "民主進步黨", "number": 8, "sourceUrl": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%AC%AC08%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 10358},
       {"name": "洪建興", "party": "無黨籍", "number": 9, "sourceUrl": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%AC%AC08%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 322}
     ]},
-    {"office": "council", "county": "彰化縣", "district": "第9選舉區", "area": "平地原住民", "seats": 1, "indigenous": "plain", "progress": {"reported": 1083, "total": 1087}, "candidates": [
-      {"name": "陳明義", "party": "無黨籍", "number": 1, "votes": 363},
-      {"name": "陳榮妹", "party": "中國國民黨", "number": 2, "votes": 891}
+    {"office": "council", "county": "彰化縣", "district": "第9選舉區", "area": "平地原住民", "seats": 1, "indigenous": "plain", "progress": {"reported": 1085, "total": 1087}, "candidates": [
+      {"name": "陳明義", "party": "無黨籍", "number": 1, "votes": 371},
+      {"name": "陳榮妹", "party": "中國國民黨", "number": 2, "votes": 895}
     ]},
     {"office": "council", "county": "南投縣", "district": "第1選舉區", "area": "南投市、名間鄉", "seats": 10, "womenSeats": 2, "progress": {"reported": 122, "total": 122}, "candidates": [
       {"name": "吳棋楠", "party": "民主進步黨", "sourceUrl": "https://eebulletin.cec.gov.tw/115/10%E5%8D%97%E6%8A%95%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/%E8%87%BA%E7%81%A3%E7%9C%81%E5%8D%97%E6%8A%95%E7%B8%A3%E8%AD%B0%E6%9C%83%E7%AC%AC21%E5%B1%86%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89%E7%AC%AC1%E9%81%B8%E5%8D%80.pdf#page=1", "number": 1, "votes": 4999},
@@ -30409,8 +30409,8 @@
     {"office": "village", "county": "雲林縣", "district": "斗六市文化里", "progress": {"reported": 2, "total": 2}, "candidates": [
       {"name": "王明池", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%96%97%E5%85%AD%E5%B8%82/%E6%96%97%E5%85%AD-%E9%87%8C%E9%95%B7.pdf#page=10", "votes": 1219}
     ]},
-    {"office": "village", "county": "雲林縣", "district": "斗六市明德里", "progress": {"reported": 2, "total": 3}, "candidates": [
-      {"name": "賴國進", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%96%97%E5%85%AD%E5%B8%82/%E6%96%97%E5%85%AD-%E9%87%8C%E9%95%B7.pdf#page=9", "votes": 1412}
+    {"office": "village", "county": "雲林縣", "district": "斗六市明德里", "progress": {"reported": 3, "total": 3}, "candidates": [
+      {"name": "賴國進", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%96%97%E5%85%AD%E5%B8%82/%E6%96%97%E5%85%AD-%E9%87%8C%E9%95%B7.pdf#page=9", "votes": 2138}
     ]},
     {"office": "village", "county": "雲林縣", "district": "斗六市林頭里", "progress": {"reported": 3, "total": 3}, "candidates": [
       {"name": "張雅筑", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%96%97%E5%85%AD%E5%B8%82/%E6%96%97%E5%85%AD-%E9%87%8C%E9%95%B7.pdf#page=14", "votes": 2323}
@@ -30448,8 +30448,8 @@
     {"office": "village", "county": "雲林縣", "district": "斗六市溪洲里", "progress": {"reported": 3, "total": 3}, "candidates": [
       {"name": "徐文順", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%96%97%E5%85%AD%E5%B8%82/%E6%96%97%E5%85%AD-%E9%87%8C%E9%95%B7.pdf#page=31", "votes": 1572}
     ]},
-    {"office": "village", "county": "雲林縣", "district": "斗六市社口里", "progress": {"reported": 1, "total": 2}, "candidates": [
-      {"name": "蘇宴民", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%96%97%E5%85%AD%E5%B8%82/%E6%96%97%E5%85%AD-%E9%87%8C%E9%95%B7.pdf#page=13", "votes": 461}
+    {"office": "village", "county": "雲林縣", "district": "斗六市社口里", "progress": {"reported": 2, "total": 2}, "candidates": [
+      {"name": "蘇宴民", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%96%97%E5%85%AD%E5%B8%82/%E6%96%97%E5%85%AD-%E9%87%8C%E9%95%B7.pdf#page=13", "votes": 1242}
     ]},
     {"office": "village", "county": "雲林縣", "district": "斗六市虎溪里", "progress": {"reported": 3, "total": 3}, "candidates": [
       {"name": "翁英助", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%96%97%E5%85%AD%E5%B8%82/%E6%96%97%E5%85%AD-%E9%87%8C%E9%95%B7.pdf#page=38", "votes": 743},
@@ -30483,8 +30483,8 @@
       {"name": "丁萬翁", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%96%97%E5%85%AD%E5%B8%82/%E6%96%97%E5%85%AD-%E9%87%8C%E9%95%B7.pdf#page=29", "votes": 623},
       {"name": "楊美滿", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%96%97%E5%85%AD%E5%B8%82/%E6%96%97%E5%85%AD-%E9%87%8C%E9%95%B7.pdf#page=29", "votes": 1754}
     ]},
-    {"office": "village", "county": "雲林縣", "district": "斗六市長平里", "progress": {"reported": 1, "total": 2}, "candidates": [
-      {"name": "高忠傑", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%96%97%E5%85%AD%E5%B8%82/%E6%96%97%E5%85%AD-%E9%87%8C%E9%95%B7.pdf#page=20", "votes": 297}
+    {"office": "village", "county": "雲林縣", "district": "斗六市長平里", "progress": {"reported": 2, "total": 2}, "candidates": [
+      {"name": "高忠傑", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%96%97%E5%85%AD%E5%B8%82/%E6%96%97%E5%85%AD-%E9%87%8C%E9%95%B7.pdf#page=20", "votes": 1135}
     ]},
     {"office": "village", "county": "雲林縣", "district": "斗六市龍潭里", "progress": {"reported": 2, "total": 2}, "candidates": [
       {"name": "洪志嘉", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%96%97%E5%85%AD%E5%B8%82/%E6%96%97%E5%85%AD-%E9%87%8C%E9%95%B7.pdf#page=16", "votes": 477},
@@ -30898,11 +30898,11 @@
     {"office": "village", "county": "雲林縣", "district": "虎尾鎮堀頭里", "progress": {"reported": 1, "total": 1}, "candidates": [
       {"name": "李萬壽", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/19%E8%99%8E%E5%B0%BE_%E5%A0%80%E9%A0%AD%E9%87%8C1%E4%BA%BA.pdf#page=1", "votes": 528}
     ]},
-    {"office": "village", "county": "雲林縣", "district": "虎尾鎮墾地里", "progress": {"reported": 2, "total": 3}, "candidates": [
-      {"name": "劉碧玉", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/15%E8%99%8E%E5%B0%BE_%E5%A2%BE%E5%9C%B0%E9%87%8C4%E4%BA%BAK.pdf#page=1", "votes": 508},
-      {"name": "廖裕民", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/15%E8%99%8E%E5%B0%BE_%E5%A2%BE%E5%9C%B0%E9%87%8C4%E4%BA%BAK.pdf#page=1", "votes": 546},
-      {"name": "蘇麗宇", "party": "中華政黨聯盟", "number": 3, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/15%E8%99%8E%E5%B0%BE_%E5%A2%BE%E5%9C%B0%E9%87%8C4%E4%BA%BAK.pdf#page=1", "votes": 11},
-      {"name": "陳聖祿", "party": "無黨籍", "number": 4, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/15%E8%99%8E%E5%B0%BE_%E5%A2%BE%E5%9C%B0%E9%87%8C4%E4%BA%BAK.pdf#page=1", "votes": 58}
+    {"office": "village", "county": "雲林縣", "district": "虎尾鎮墾地里", "progress": {"reported": 3, "total": 3}, "candidates": [
+      {"name": "劉碧玉", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/15%E8%99%8E%E5%B0%BE_%E5%A2%BE%E5%9C%B0%E9%87%8C4%E4%BA%BAK.pdf#page=1", "votes": 742},
+      {"name": "廖裕民", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/15%E8%99%8E%E5%B0%BE_%E5%A2%BE%E5%9C%B0%E9%87%8C4%E4%BA%BAK.pdf#page=1", "votes": 849},
+      {"name": "蘇麗宇", "party": "中華政黨聯盟", "number": 3, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/15%E8%99%8E%E5%B0%BE_%E5%A2%BE%E5%9C%B0%E9%87%8C4%E4%BA%BAK.pdf#page=1", "votes": 17},
+      {"name": "陳聖祿", "party": "無黨籍", "number": 4, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/15%E8%99%8E%E5%B0%BE_%E5%A2%BE%E5%9C%B0%E9%87%8C4%E4%BA%BAK.pdf#page=1", "votes": 104}
     ]},
     {"office": "village", "county": "雲林縣", "district": "虎尾鎮安慶里", "progress": {"reported": 1, "total": 1}, "candidates": [
       {"name": "廖勝雄", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/07%E8%99%8E%E5%B0%BE_%E5%AE%89%E6%85%B6%E9%87%8C1%E4%BA%BA.pdf#page=1", "votes": 664}
@@ -30914,9 +30914,9 @@
       {"name": "林全喜", "party": "無黨籍", "number": 4, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/20%E8%99%8E%E5%B0%BE_%E5%AE%89%E6%BA%AA%E9%87%8C5%E4%BA%BAO.pdf#page=1", "votes": 88},
       {"name": "林榮洲", "party": "無黨籍", "number": 5, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/20%E8%99%8E%E5%B0%BE_%E5%AE%89%E6%BA%AA%E9%87%8C5%E4%BA%BAO.pdf#page=1", "votes": 78}
     ]},
-    {"office": "village", "county": "雲林縣", "district": "虎尾鎮平和里", "progress": {"reported": 3, "total": 4}, "candidates": [
-      {"name": "陳麗娟", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/08%E8%99%8E%E5%B0%BE_%E5%B9%B3%E5%92%8C%E9%87%8C2%E4%BA%BAO.pdf#page=1", "votes": 1307},
-      {"name": "黃文科", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/08%E8%99%8E%E5%B0%BE_%E5%B9%B3%E5%92%8C%E9%87%8C2%E4%BA%BAO.pdf#page=1", "votes": 835}
+    {"office": "village", "county": "雲林縣", "district": "虎尾鎮平和里", "progress": {"reported": 4, "total": 4}, "candidates": [
+      {"name": "陳麗娟", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/08%E8%99%8E%E5%B0%BE_%E5%B9%B3%E5%92%8C%E9%87%8C2%E4%BA%BAO.pdf#page=1", "votes": 1750},
+      {"name": "黃文科", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/08%E8%99%8E%E5%B0%BE_%E5%B9%B3%E5%92%8C%E9%87%8C2%E4%BA%BAO.pdf#page=1", "votes": 1120}
     ]},
     {"office": "village", "county": "雲林縣", "district": "虎尾鎮廉使里", "progress": {"reported": 4, "total": 4}, "candidates": [
       {"name": "戴國華", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%99%8E%E5%B0%BE%E9%8E%AE/22%E8%99%8E%E5%B0%BE_%E5%BB%89%E4%BD%BF%E9%87%8C2%E4%BA%BAO.pdf#page=1", "votes": 1316},
@@ -32087,9 +32087,9 @@
       {"name": "侯明堯", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/12%E5%98%89%E7%BE%A9%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%9C%B4%E5%AD%90%E5%B8%82/%E6%9C%B4%E5%AD%90%E5%B8%82%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%87%8C%E9%95%B7.pdf#page=1", "votes": 243},
       {"name": "侯金地", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/12%E5%98%89%E7%BE%A9%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%9C%B4%E5%AD%90%E5%B8%82/%E6%9C%B4%E5%AD%90%E5%B8%82%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%87%8C%E9%95%B7.pdf#page=1", "votes": 331}
     ]},
-    {"office": "village", "county": "嘉義縣", "district": "朴子市竹圍里", "progress": {"reported": 2, "total": 3}, "candidates": [
-      {"name": "莊長源", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/12%E5%98%89%E7%BE%A9%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%9C%B4%E5%AD%90%E5%B8%82/%E6%9C%B4%E5%AD%90%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%87%8C%E9%95%B7.pdf#page=1", "votes": 1334},
-      {"name": "蔡雅靜", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/12%E5%98%89%E7%BE%A9%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%9C%B4%E5%AD%90%E5%B8%82/%E6%9C%B4%E5%AD%90%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%87%8C%E9%95%B7.pdf#page=1", "votes": 474}
+    {"office": "village", "county": "嘉義縣", "district": "朴子市竹圍里", "progress": {"reported": 3, "total": 3}, "candidates": [
+      {"name": "莊長源", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/12%E5%98%89%E7%BE%A9%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%9C%B4%E5%AD%90%E5%B8%82/%E6%9C%B4%E5%AD%90%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%87%8C%E9%95%B7.pdf#page=1", "votes": 2015},
+      {"name": "蔡雅靜", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/12%E5%98%89%E7%BE%A9%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%9C%B4%E5%AD%90%E5%B8%82/%E6%9C%B4%E5%AD%90%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%87%8C%E9%95%B7.pdf#page=1", "votes": 732}
     ]},
     {"office": "village", "county": "嘉義縣", "district": "朴子市竹村里", "progress": {"reported": 1, "total": 1}, "candidates": [
       {"name": "郭文典", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/12%E5%98%89%E7%BE%A9%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E6%9C%B4%E5%AD%90%E5%B8%82/%E6%9C%B4%E5%AD%90%E5%B8%82%E7%AC%AC3%E9%81%B8%E5%8D%80%E9%87%8C%E9%95%B7.pdf#page=1", "votes": 426},
@@ -32826,9 +32826,9 @@
       {"name": "陳天謀", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/12%E5%98%89%E7%BE%A9%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E9%B9%BF%E8%8D%89%E9%84%89/%E9%B9%BF%E8%8D%89%E9%84%89%E7%AC%AC1%E9%81%B8%E5%8D%80%E6%9D%91%E9%95%B7.pdf#page=1", "votes": 541},
       {"name": "黃明旺", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/12%E5%98%89%E7%BE%A9%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E9%B9%BF%E8%8D%89%E9%84%89/%E9%B9%BF%E8%8D%89%E9%84%89%E7%AC%AC1%E9%81%B8%E5%8D%80%E6%9D%91%E9%95%B7.pdf#page=1", "votes": 214}
     ]},
-    {"office": "village", "county": "屏東縣", "district": "三地門鄉三地村", "progress": {"reported": 0, "total": 1}, "candidates": [
-      {"name": "唐有財", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E4%B8%89%E5%9C%B0%E9%96%80%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=2", "votes": 0},
-      {"name": "卓文德", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E4%B8%89%E5%9C%B0%E9%96%80%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=2", "votes": 0}
+    {"office": "village", "county": "屏東縣", "district": "三地門鄉三地村", "progress": {"reported": 1, "total": 1}, "candidates": [
+      {"name": "唐有財", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E4%B8%89%E5%9C%B0%E9%96%80%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=2", "votes": 551},
+      {"name": "卓文德", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E4%B8%89%E5%9C%B0%E9%96%80%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=2", "votes": 587}
     ]},
     {"office": "village", "county": "屏東縣", "district": "三地門鄉口社村", "progress": {"reported": 1, "total": 1}, "candidates": [
       {"name": "宋造福", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E4%B8%89%E5%9C%B0%E9%96%80%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=3", "votes": 467}
@@ -32969,8 +32969,8 @@
       {"name": "李信雄", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/115%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1-%E4%BE%86%E7%BE%A9%E9%84%89.pdf#page=2", "votes": 262},
       {"name": "孔志強", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/115%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1-%E4%BE%86%E7%BE%A9%E9%84%89.pdf#page=2", "votes": 392}
     ]},
-    {"office": "village", "county": "屏東縣", "district": "來義鄉望嘉村", "progress": {"reported": 0, "total": 1}, "candidates": [
-      {"name": "張錦参", "party": "無黨籍", "number": 1, "votes": 0}
+    {"office": "village", "county": "屏東縣", "district": "來義鄉望嘉村", "progress": {"reported": 1, "total": 1}, "candidates": [
+      {"name": "張錦参", "party": "無黨籍", "number": 1, "votes": 670}
     ]},
     {"office": "village", "county": "屏東縣", "district": "來義鄉義林村", "progress": {"reported": 2, "total": 2}, "candidates": [
       {"name": "宗健邦", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/115%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1-%E4%BE%86%E7%BE%A9%E9%84%89.pdf#page=2", "votes": 421}
@@ -33053,12 +33053,12 @@
       {"name": "潘玉燕", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E5%85%A7%E5%9F%94%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=8", "votes": 0},
       {"name": "潘其良", "party": "無黨籍", "number": 3, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E5%85%A7%E5%9F%94%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=8", "votes": 0}
     ]},
-    {"office": "village", "county": "屏東縣", "district": "內埔鄉黎明村", "progress": {"reported": 1, "total": 2}, "candidates": [
-      {"name": "黃永全", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E5%85%A7%E5%9F%94%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=8", "votes": 551}
+    {"office": "village", "county": "屏東縣", "district": "內埔鄉黎明村", "progress": {"reported": 2, "total": 2}, "candidates": [
+      {"name": "黃永全", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E5%85%A7%E5%9F%94%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=8", "votes": 1077}
     ]},
-    {"office": "village", "county": "屏東縣", "district": "內埔鄉龍泉村", "progress": {"reported": 1, "total": 2}, "candidates": [
-      {"name": "徐玉全", "party": "中國國民黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E5%85%A7%E5%9F%94%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=8", "votes": 259},
-      {"name": "田榮洲", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E5%85%A7%E5%9F%94%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=8", "votes": 360}
+    {"office": "village", "county": "屏東縣", "district": "內埔鄉龍泉村", "progress": {"reported": 2, "total": 2}, "candidates": [
+      {"name": "徐玉全", "party": "中國國民黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E5%85%A7%E5%9F%94%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=8", "votes": 585},
+      {"name": "田榮洲", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E5%85%A7%E5%9F%94%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=8", "votes": 814}
     ]},
     {"office": "village", "county": "屏東縣", "district": "內埔鄉龍潭村", "progress": {"reported": 2, "total": 2}, "candidates": [
       {"name": "王建新", "party": "中國國民黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E5%85%A7%E5%9F%94%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=8", "votes": 1121}
@@ -33195,9 +33195,9 @@
       {"name": "漆明珍", "party": "無黨籍", "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/115%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1-%E6%96%B0%E9%84%89%E9%84%89.pdf", "number": 1, "votes": 1910},
       {"name": "賴榮彬", "party": "中國國民黨", "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/115%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1-%E6%96%B0%E9%84%89%E9%84%89.pdf", "number": 2, "votes": 2592}
     ]},
-    {"office": "village", "county": "屏東縣", "district": "屏東市崇陽里", "progress": {"reported": 5, "total": 6}, "candidates": [
-      {"name": "湯欽福", "party": "中國國民黨", "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/115%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1-%E6%96%B0%E9%84%89%E9%84%89.pdf", "number": 1, "votes": 2236},
-      {"name": "吳靜苑", "party": "無黨籍", "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/115%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1-%E6%96%B0%E9%84%89%E9%84%89.pdf", "number": 2, "votes": 1263}
+    {"office": "village", "county": "屏東縣", "district": "屏東市崇陽里", "progress": {"reported": 6, "total": 6}, "candidates": [
+      {"name": "湯欽福", "party": "中國國民黨", "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/115%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1-%E6%96%B0%E9%84%89%E9%84%89.pdf", "number": 1, "votes": 2539},
+      {"name": "吳靜苑", "party": "無黨籍", "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/115%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1-%E6%96%B0%E9%84%89%E9%84%89.pdf", "number": 2, "votes": 1686}
     ]},
     {"office": "village", "county": "屏東縣", "district": "屏東市廣興里", "progress": {"reported": 2, "total": 2}, "candidates": [
       {"name": "陳燕周", "party": "無黨籍", "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/115%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1-%E6%96%B0%E9%84%89%E9%84%89.pdf", "number": 1, "votes": 783},
@@ -33341,9 +33341,9 @@
     {"office": "village", "county": "屏東縣", "district": "崁頂鄉圍內村", "progress": {"reported": 1, "total": 1}, "candidates": [
       {"name": "劉松美", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E5%B4%81%E9%A0%82%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=2", "votes": 683}
     ]},
-    {"office": "village", "county": "屏東縣", "district": "崁頂鄉園寮村", "progress": {"reported": 1, "total": 2}, "candidates": [
-      {"name": "許月雲", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E5%B4%81%E9%A0%82%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=1", "votes": 76},
-      {"name": "莊天賜", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E5%B4%81%E9%A0%82%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=1", "votes": 430}
+    {"office": "village", "county": "屏東縣", "district": "崁頂鄉園寮村", "progress": {"reported": 2, "total": 2}, "candidates": [
+      {"name": "許月雲", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E5%B4%81%E9%A0%82%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=1", "votes": 334},
+      {"name": "莊天賜", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E5%B4%81%E9%A0%82%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=1", "votes": 966}
     ]},
     {"office": "village", "county": "屏東縣", "district": "崁頂鄉崁頂村", "progress": {"reported": 2, "total": 2}, "candidates": [
       {"name": "陳林美儉", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E5%B4%81%E9%A0%82%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=1", "votes": 506},
@@ -34111,9 +34111,9 @@
     {"office": "village", "county": "屏東縣", "district": "萬丹鄉水泉村", "progress": {"reported": 2, "total": 2}, "candidates": [
       {"name": "李協振", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%90%AC%E4%B8%B9%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=4", "votes": 1031}
     ]},
-    {"office": "village", "county": "屏東縣", "district": "萬丹鄉灣內村", "progress": {"reported": 0, "total": 1}, "candidates": [
-      {"name": "林旺鴻", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%90%AC%E4%B8%B9%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=6", "votes": 0},
-      {"name": "陳玉意", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%90%AC%E4%B8%B9%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=6", "votes": 0}
+    {"office": "village", "county": "屏東縣", "district": "萬丹鄉灣內村", "progress": {"reported": 1, "total": 1}, "candidates": [
+      {"name": "林旺鴻", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%90%AC%E4%B8%B9%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=6", "votes": 428},
+      {"name": "陳玉意", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%90%AC%E4%B8%B9%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=6", "votes": 434}
     ]},
     {"office": "village", "county": "屏東縣", "district": "萬丹鄉甘棠村", "progress": {"reported": 1, "total": 1}, "candidates": [
       {"name": "許玉英", "party": "無黨籍", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E8%90%AC%E4%B8%B9%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=2", "votes": 211}
@@ -34402,8 +34402,8 @@
       {"name": "盧忠勤", "party": "無黨籍", "number": 2, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E9%9C%A7%E8%87%BA%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=1", "votes": 312},
       {"name": "凃俊雄", "party": "無黨籍", "number": 3, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E9%9C%A7%E8%87%BA%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=1", "votes": 269}
     ]},
-    {"office": "village", "county": "屏東縣", "district": "高樹鄉南華村", "progress": {"reported": 0, "total": 1}, "candidates": [
-      {"name": "吳林秋月", "party": "無黨籍", "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E9%AB%98%E6%A8%B9%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=5", "number": 1, "votes": 0}
+    {"office": "village", "county": "屏東縣", "district": "高樹鄉南華村", "progress": {"reported": 1, "total": 1}, "candidates": [
+      {"name": "吳林秋月", "party": "無黨籍", "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E9%AB%98%E6%A8%B9%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=5", "number": 1, "votes": 630}
     ]},
     {"office": "village", "county": "屏東縣", "district": "高樹鄉司馬村", "progress": {"reported": 1, "total": 1}, "candidates": [
       {"name": "黃佳菱", "party": "中國國民黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/05%E6%9D%91%E9%87%8C%E9%95%B7/%E9%AB%98%E6%A8%B9%E9%84%89%E5%85%AC%E5%A0%B1.pdf#page=4", "votes": 175},
