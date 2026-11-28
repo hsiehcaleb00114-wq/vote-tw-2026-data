@@ -2,10 +2,10 @@
   "version": 1,
   "updated": "2026-11-28",
   "source": "中選會「115年地方公職人員選舉候選人登記名冊」，議員以上已排除 10/16 審定不合格者；號次：中央社 10/27 整理各縣市選委會抽籤結果；號次：中選會選舉公報（115/11/17）；號次：中選會選舉公報（115/11/17 公告）；號次：中選會選舉公報（115/11/17 公告，掃描版以 OCR 判讀）；號次：各縣市選委會候選人姓名號次抽籤結果（115/10/27）；號次依中選會選舉專區候選人名單",
-  "referendums": [{"no": 22, "question": "你是否支持政府使用「核電」振興經濟，以廢除「非核家園」的能源政策？", "proposer": "立法院", "date": "2026-11-28", "forums": "2026-11-09/2026-11-21", "sourceUrl": "https://web.cec.gov.tw/api/file/3ea9497f-7945-49a2-bd4b-375e3d6f1ddf.pdf", "infoUrl": "https://web.cec.gov.tw/referendum", "result": {"agree": 7429306, "disagree": 4554665, "electorate": 20003835, "invalid": 567070, "reported": 18237, "total": 18248}}],
+  "referendums": [{"no": 22, "question": "你是否支持政府使用「核電」振興經濟，以廢除「非核家園」的能源政策？", "proposer": "立法院", "date": "2026-11-28", "forums": "2026-11-09/2026-11-21", "sourceUrl": "https://web.cec.gov.tw/api/file/3ea9497f-7945-49a2-bd4b-375e3d6f1ddf.pdf", "infoUrl": "https://web.cec.gov.tw/referendum", "result": {"agree": 7429714, "disagree": 4554908, "electorate": 20003835, "invalid": 567102, "reported": 18238, "total": 18248}}],
   "vacantVillages": [{"county": "新北市", "district": "永和區永成里"}],
   "stoppedRaces": [{"office": "village", "county": "彰化縣", "district": "田尾鄉新興村", "reason": "候選人蒲創結死亡，候選人數不足應選名額", "source": "https://www.mirrormedia.mg/external/setn_1943791"}, {"office": "village", "county": "嘉義縣", "district": "太保市安仁里", "reason": "候選人陳政龍死亡，候選人數不足應選名額", "source": "https://www.mirrormedia.mg/external/setn_1943791"}, {"office": "village", "county": "新北市", "district": "三重區長安里", "reason": "候選人李定軒死亡，候選人數不足應選名額", "source": "https://www.mirrormedia.mg/external/setn_1943791"}, {"office": "township_rep", "county": "臺東縣", "district": "金峰鄉第2選舉區", "reason": "候選人許政輝死亡，候選人數不足應選名額", "source": "https://www.mirrormedia.mg/external/setn_1943791"}],
-  "results": {"updatedAt": "2026-11-28T23:07:13+08:00", "final": false, "source": "中選會計票資訊網站", "progress": {"reported": 18237, "total": 18248}},
+  "results": {"updatedAt": "2026-11-28T23:12:21+08:00", "final": false, "source": "中選會計票資訊網站", "progress": {"reported": 18237, "total": 18248}},
   "races": [
     {"office": "mayor", "county": "臺北市", "progress": {"reported": 1790, "total": 1790}, "candidates": [
       {"name": "郭璽", "party": "台灣麻將最大黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/01%E8%87%BA%E5%8C%97%E5%B8%82/01%E5%B8%82%E9%95%B7/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AC%AC9%E5%B1%86%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf#page=1", "votes": 2547},
@@ -1222,22 +1222,22 @@
       {"name": "金凱傑 Ilia．Nangavulan", "party": "中國國民黨", "number": 7, "votes": 278},
       {"name": "吳秋祿", "party": "中國國民黨", "number": 8, "votes": 318}
     ]},
-    {"office": "council", "county": "彰化縣", "district": "第1選舉區", "area": "彰化市、花壇鄉、芬園鄉", "seats": 12, "womenSeats": 3, "progress": {"reported": 247, "total": 248}, "candidates": [
-      {"name": "許雅琳", "party": "民主進步黨", "number": 1, "votes": 12525},
-      {"name": "許原龍", "party": "中國國民黨", "number": 2, "votes": 12231},
-      {"name": "陳銌銌", "party": "無黨籍", "number": 3, "votes": 6048},
-      {"name": "温芝樺", "party": "中國國民黨", "number": 4, "votes": 11061},
-      {"name": "莊陞漢", "party": "民主進步黨", "number": 5, "votes": 6197},
-      {"name": "黃玉如", "party": "無黨籍", "number": 6, "votes": 6745},
-      {"name": "黃千宴", "party": "中國國民黨", "number": 7, "votes": 7034},
-      {"name": "顧勝敏", "party": "中國國民黨", "number": 8, "votes": 8838},
-      {"name": "白玉如", "party": "中國國民黨", "number": 9, "votes": 7445},
-      {"name": "李成濟", "party": "民主進步黨", "number": 10, "votes": 10104},
-      {"name": "林世賢", "party": "民主進步黨", "number": 11, "votes": 14388},
-      {"name": "林世明", "party": "民主進步黨", "number": 12, "votes": 13362},
-      {"name": "吳韋達", "party": "台灣民眾黨", "number": 13, "votes": 10436},
-      {"name": "楊子賢", "party": "民主進步黨", "number": 14, "votes": 13953},
-      {"name": "謝宗樺", "party": "無黨籍", "number": 15, "votes": 7749}
+    {"office": "council", "county": "彰化縣", "district": "第1選舉區", "area": "彰化市、花壇鄉、芬園鄉", "seats": 12, "womenSeats": 3, "progress": {"reported": 248, "total": 248}, "candidates": [
+      {"name": "許雅琳", "party": "民主進步黨", "number": 1, "votes": 12571},
+      {"name": "許原龍", "party": "中國國民黨", "number": 2, "votes": 12245},
+      {"name": "陳銌銌", "party": "無黨籍", "number": 3, "votes": 6054},
+      {"name": "温芝樺", "party": "中國國民黨", "number": 4, "votes": 11100},
+      {"name": "莊陞漢", "party": "民主進步黨", "number": 5, "votes": 6220},
+      {"name": "黃玉如", "party": "無黨籍", "number": 6, "votes": 6779},
+      {"name": "黃千宴", "party": "中國國民黨", "number": 7, "votes": 7059},
+      {"name": "顧勝敏", "party": "中國國民黨", "number": 8, "votes": 8848},
+      {"name": "白玉如", "party": "中國國民黨", "number": 9, "votes": 7459},
+      {"name": "李成濟", "party": "民主進步黨", "number": 10, "votes": 10107},
+      {"name": "林世賢", "party": "民主進步黨", "number": 11, "votes": 14470},
+      {"name": "林世明", "party": "民主進步黨", "number": 12, "votes": 13402},
+      {"name": "吳韋達", "party": "台灣民眾黨", "number": 13, "votes": 10481},
+      {"name": "楊子賢", "party": "民主進步黨", "number": 14, "votes": 14024},
+      {"name": "謝宗樺", "party": "無黨籍", "number": 15, "votes": 7984}
     ]},
     {"office": "council", "county": "彰化縣", "district": "第2選舉區", "area": "鹿港鎮、福興鄉、秀水鄉", "seats": 7, "womenSeats": 1, "progress": {"reported": 141, "total": 141}, "candidates": [
       {"name": "楊竣程", "party": "中國國民黨", "number": 1, "sourceUrl": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%AC%AC02%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 7334},
@@ -1314,9 +1314,9 @@
       {"name": "洪子超", "party": "民主進步黨", "number": 8, "sourceUrl": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%AC%AC08%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 10358},
       {"name": "洪建興", "party": "無黨籍", "number": 9, "sourceUrl": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%AC%AC08%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1", "votes": 322}
     ]},
-    {"office": "council", "county": "彰化縣", "district": "第9選舉區", "area": "平地原住民", "seats": 1, "indigenous": "plain", "progress": {"reported": 1086, "total": 1087}, "candidates": [
+    {"office": "council", "county": "彰化縣", "district": "第9選舉區", "area": "平地原住民", "seats": 1, "indigenous": "plain", "progress": {"reported": 1087, "total": 1087}, "candidates": [
       {"name": "陳明義", "party": "無黨籍", "number": 1, "votes": 371},
-      {"name": "陳榮妹", "party": "中國國民黨", "number": 2, "votes": 899}
+      {"name": "陳榮妹", "party": "中國國民黨", "number": 2, "votes": 902}
     ]},
     {"office": "council", "county": "南投縣", "district": "第1選舉區", "area": "南投市、名間鄉", "seats": 10, "womenSeats": 2, "progress": {"reported": 122, "total": 122}, "candidates": [
       {"name": "吳棋楠", "party": "民主進步黨", "sourceUrl": "https://eebulletin.cec.gov.tw/115/10%E5%8D%97%E6%8A%95%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/%E8%87%BA%E7%81%A3%E7%9C%81%E5%8D%97%E6%8A%95%E7%B8%A3%E8%AD%B0%E6%9C%83%E7%AC%AC21%E5%B1%86%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89%E7%AC%AC1%E9%81%B8%E5%8D%80.pdf#page=1", "number": 1, "votes": 4999},
