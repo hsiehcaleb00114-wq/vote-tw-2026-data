@@ -85,6 +85,16 @@ async function round(source) {
     log('… 還沒有票數，等下一輪');
     return;
   }
+  // 最終結果：開票早已完成，中選會公告後頁面的「已送投票所數」會歸零，沿用 election.json 裡較大的進度
+  if (final) {
+    const prev = new Map(data.races.map((r) => [`${r.office}~${r.county}~${r.office === 'mayor' ? '' : r.district ?? ''}`, r.progress]));
+    for (const row of got.rows ?? []) {
+      const p = prev.get(`${row.office}~${row.county}~${row.office === 'mayor' ? '' : row.district ?? ''}`);
+      if (p && (row.reported === '' || row.reported < p.reported)) Object.assign(row, { reported: p.reported, total: p.total });
+    }
+    const pp = data.results?.progress;
+    if (pp && got.progress && got.progress.reported < pp.reported) got.progress = { ...pp };
+  }
   const csvFile = got.csvFile ?? writeCsv(got.rows ?? []);
   const reported = got.progress?.reported ?? -1;
   if (reported < lastReported) {
