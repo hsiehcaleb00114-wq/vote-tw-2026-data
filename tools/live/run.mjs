@@ -93,7 +93,7 @@ async function round(source) {
       if (p && (row.reported === '' || row.reported < p.reported)) Object.assign(row, { reported: p.reported, total: p.total });
     }
     const pp = data.results?.progress;
-    if (pp && got.progress && got.progress.reported < pp.reported) got.progress = { ...pp };
+    if (pp && (!got.progress || got.progress.reported < pp.reported)) got.progress = { ...pp };
   }
   const csvFile = got.csvFile ?? writeCsv(got.rows ?? []);
   const reported = got.progress?.reported ?? -1;
